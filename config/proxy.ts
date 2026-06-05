@@ -13,7 +13,7 @@ export default {
       pathRewrite: { '^/api/': '/api/' },
     },
     '/v1/': {
-      target: 'http://203.162.10.108:8099',
+      target: 'https://ript-equipment-server.onrender.com',
       changeOrigin: true,
       pathRewrite: { '^': '' },
     },
